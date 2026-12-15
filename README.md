@@ -1,5 +1,7 @@
 # UX NNG Playbook
 
+**English** · [Українська](README.uk.md)
+
 “Make this easier to use” doesn’t tell your team what to build, fix first, or test. This Agent Skill turns that feedback into a flow with acceptance checks, a prioritized fix list, or a usability-test plan your team can run.
 
 ## Install and activate

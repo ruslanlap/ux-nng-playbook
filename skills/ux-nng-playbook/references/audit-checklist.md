@@ -1,5 +1,7 @@
 # UX audit checklist
 
+**English** · [Українська](audit-checklist.uk.md)
+
 Original audit prompts adapted from [Jakob Nielsen’s ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/). Apply them to a defined task and audience, not as a compliance score. For each relevant check, record the evidence or name the next test. Skip irrelevant checks; do not turn untested behavior into a finding.
 
 1. **System feedback:** After an action, can users tell promptly whether the system is waiting, succeeded, or needs attention?

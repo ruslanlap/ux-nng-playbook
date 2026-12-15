@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="368" viewBox="0 0 840 368" role="img" aria-labelledby="title desc" xml:lang="uk">
+  <title id="title">Обери режим UX-роботи</title>
+  <desc id="desc">Це три незалежні режими. Дизайн дає сценарій, ключові стани, вимоги до доступності та критерії приймання. Аудит дає пріоритетні знахідки, докази, виправлення й повторні перевірки. План тесту дає критерії добору учасників, нейтральні завдання, нотатки модератора, критерії успіху й правила повторної перевірки.</desc>
+  <rect x="1" y="1" width="838" height="366" rx="17" fill="#101820" stroke="#8193A5" stroke-width="2"/>
+  <g fill="none" stroke="#667C90" stroke-width="1.5">
+    <rect x="26" y="116" width="788" height="68" rx="8"/>
+    <rect x="26" y="194" width="788" height="68" rx="8"/>
+    <rect x="26" y="272" width="788" height="68" rx="8"/>
+  </g>
+  <path d="M292 150h23m-6-6 6 6-6 6 M292 228h23m-6-6 6 6-6 6 M292 306h23m-6-6 6 6-6 6" fill="none" stroke="#99E7D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+    <text x="28" y="46" fill="#F4F7FA" font-size="29" font-weight="700">Обери режим UX-роботи</text>
+    <text x="28" y="73" fill="#C3D0DC" font-size="17">Почни із завдання користувача. Режими не мають обов’язкового порядку.</text>
+    <g fill="#99E7D2" font-size="13" font-weight="700" letter-spacing="1.7">
+      <text x="44" y="105">РЕЖИМ</text>
+      <text x="344" y="105">РЕЗУЛЬТАТ</text>
+    </g>
+    <g fill="#F4F7FA" font-size="22" font-weight="650">
+      <text x="44" y="158">Дизайн сценарію</text>
+      <text x="44" y="236">Аудит інтерфейсу</text>
+      <text x="44" y="314">План юзабіліті-тесту</text>
+    </g>
+    <g fill="#C3D0DC" font-size="17">
+      <text x="344" y="146">Кроки, ключові стани й припущення<tspan x="344" dy="23">Доступність і критерії приймання</tspan></text>
+      <text x="344" y="224">Знахідки за впливом, статус доказів<tspan x="344" dy="23">Виправлення й кроки повторної перевірки</tspan></text>
+      <text x="344" y="302">Добір учасників, завдання, нотатки модератора<tspan x="344" dy="23">Критерії успіху й умови повторної перевірки</tspan></text>
+    </g>
+  </g>
+</svg>

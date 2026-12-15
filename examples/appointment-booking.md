@@ -1,5 +1,7 @@
 # Example: mobile clinic booking
 
+**English** · [Українська](appointment-booking.uk.md)
+
 Illustrative scenario, not participant research. A first-time patient needs to book a clinic visit on a phone. The only artifact is a description of a screenshot: a date picker, three unlabeled gray dots beside dates, and a Next button. The meaning of the dots and what happens after Next are unknown.
 
 ## Design
