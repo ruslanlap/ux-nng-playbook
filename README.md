@@ -26,6 +26,8 @@ Start with who needs to do what and on which device. Pick the mode that fits the
 - **Audit** when there’s already an interface to inspect. Get prioritized fixes and retest steps, with evidence labeled **Observed**, **Inferred**, or **Not checked**.
 - **Usability-test plan** when you need to see what people actually do. Get recruitment criteria, neutral tasks, observable success criteria, and a rule for what to change based on the results.
 
+For heuristic reviews, use the [10-question audit checklist](skills/ux-nng-playbook/references/audit-checklist.md). It also includes follow-up checks for navigation, visual hierarchy, accessibility, research method, and retesting.
+
 ## Example: mobile clinic booking
 
 The [worked example](examples/appointment-booking.md) uses all three modes. The screenshot description mentions unlabeled dots beside dates. It can’t tell you whether retrying after a timeout could create a duplicate booking. That risk needs a staging check, not a bug label. This is an example, not participant research.
