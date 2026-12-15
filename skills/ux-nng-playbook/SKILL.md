@@ -27,6 +27,14 @@ For each finding, output **Priority · Evidence status · Location and evidence 
 
 Ask what behavior would change a design decision. Recruit people who match the audience and include relevant assistive technology or access needs [3]. Use staging, dummy data and consent before recording; avoid personal or sensitive records. For each task, separate **participant-facing script** (a neutral scenario and goal without UI labels, click instructions or the scripted failure) from **moderator notes** (setup, any failure to trigger, observable success, failure, and when to offer help). Record outcome as unassisted, assisted or failed; note critical errors and what the participant believed happened. State which result triggers a change and what to retest. Never present an AI walkthrough, proposed plan or small qualitative sample as real participant evidence or a population estimate.
 
+## Optional diagram and actionable TODOs
+
+- **Design:** When asked for a visual, use one fenced ` ```mermaid ` flowchart for the main path and the relevant failure and recovery branches. Mark proposed behavior as proposed. Use short labels and an accessible title and description. Keep the written flow as a fallback; output only text if the destination cannot render Mermaid.
+- **Audit:** By default append a short Markdown task list. Use `- [ ] **Priority · Fix or Verify:** Action. **Done when:** observable result.` Link each task to its finding by label or ID. Assign **Fix** to observed issues and **Verify** to inferred or unchecked risks; never convert a hypothesis into a confirmed defect.
+- **Usability-test plan:** Add an unchecked TODO list for preparing the prototype and dummy data, recruiting participants, running sessions, and reviewing evidence to decide what to change and retest. Keep moderator-only details out of participant-facing tasks.
+
+Leave tasks unchecked unless there is evidence of completion. Return Markdown only; do not create issues or update a task tracker unless the user requests it separately.
+
 ## Sources
 
 [1] Jakob Nielsen, [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/).

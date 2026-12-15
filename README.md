@@ -30,6 +30,8 @@ Start with who needs to do what and on which device. Pick the mode that fits the
 
 For heuristic reviews, use the [10-question audit checklist](skills/ux-nng-playbook/references/audit-checklist.md). It also includes follow-up checks for navigation, visual hierarchy, accessibility, research method, and retesting.
 
+Ask for a **Mermaid diagram** to visualize the proposed flow and recovery paths; a text fallback works without a renderer. Audits and test plans include **Markdown TODOs**. These do not create issues or change a tracker.
+
 ## Example: mobile clinic booking
 
 The [worked example](examples/appointment-booking.md) uses all three modes. The screenshot description mentions unlabeled dots beside dates. It can’t tell you whether retrying after a timeout could create a duplicate booking. That risk needs a staging check, not a bug label. This is an example, not participant research.
