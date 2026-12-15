@@ -4,6 +4,12 @@
 
 “Make this easier to use” doesn’t tell your team what to build, fix first, or test. This Agent Skill turns that feedback into a flow with acceptance checks, a prioritized fix list, or a usability-test plan your team can run.
 
+## Live audit demo
+
+![Real Hermes CLI audit: unlabeled date markers become a fix task; unknown booking behavior becomes a verification task.](assets/audit-demo.gif)
+
+Real agent output on an illustrative clinic booking brief. [Read the prompt and full response](examples/live-audit.md).
+
 ## Install and activate
 
 From your project directory, with Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
