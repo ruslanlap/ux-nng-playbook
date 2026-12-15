@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="368" viewBox="0 0 840 368" role="img" aria-labelledby="title desc">
+  <title id="title">Choose a UX workflow</title>
+  <desc id="desc">Pick the mode that fits your task. These are alternatives, not steps. Design a flow to get a task flow, key UI states, accessibility requirements and acceptance checks. Audit an interface to get findings ranked by impact, with evidence status, fixes and retest steps. Plan a usability test to get participant criteria, neutral tasks, moderator notes, success criteria and a rule for what to change and retest.</desc>
+  <rect x="1" y="1" width="838" height="366" rx="17" fill="#101820" stroke="#8193A5" stroke-width="2"/>
+  <g fill="none" stroke="#667C90" stroke-width="1.5">
+    <rect x="26" y="116" width="788" height="68" rx="8"/>
+    <rect x="26" y="194" width="788" height="68" rx="8"/>
+    <rect x="26" y="272" width="788" height="68" rx="8"/>
+  </g>
+  <path d="M292 150h23m-6-6 6 6-6 6 M292 228h23m-6-6 6 6-6 6 M292 306h23m-6-6 6 6-6 6" fill="none" stroke="#99E7D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'DejaVu Sans', sans-serif">
+    <text x="28" y="46" fill="#F4F7FA" font-size="29" font-weight="700">Choose a UX workflow</text>
+    <text x="28" y="73" fill="#C3D0DC" font-size="17">Start with the user’s task. Pick the mode that fits; there’s no required order.</text>
+    <g fill="#99E7D2" font-size="13" font-weight="700" letter-spacing="1.7">
+      <text x="44" y="105">MODE</text>
+      <text x="344" y="105">WHAT YOU GET</text>
+    </g>
+    <g fill="#F4F7FA" font-size="22" font-weight="650">
+      <text x="44" y="158">Design a flow</text>
+      <text x="44" y="236">Audit an interface</text>
+      <text x="44" y="314">Plan a usability test</text>
+    </g>
+    <g fill="#C3D0DC" font-size="17">
+      <text x="344" y="146">Task flow, key states and assumptions<tspan x="344" dy="23">Accessibility requirements and acceptance checks</tspan></text>
+      <text x="344" y="224">Findings ranked by user impact, with evidence<tspan x="344" dy="23">status, recommended fixes and retest steps</tspan></text>
+      <text x="344" y="302">Participant criteria, neutral tasks, moderator notes<tspan x="344" dy="23">Success criteria and when to change and retest</tspan></text>
+    </g>
+  </g>
+</svg>

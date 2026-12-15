@@ -1,27 +1,37 @@
 # UX NNG Playbook
 
-Turn “make this easier to use” into a user flow, a prioritized fix list, or a usability test your team can actually run.
+“Make this easier to use” doesn’t tell your team what to build, fix first, or test. This Agent Skill turns that feedback into a flow with acceptance checks, a prioritized fix list, or a usability-test plan your team can run.
 
-| Mode | Ask your agent | What you get |
-| --- | --- | --- |
-| Design | “Design mobile appointment booking for a first-time visitor.” | User flow, key UI states, accessibility requirements, and acceptance checks |
-| Audit | “Audit this screenshot. Separate visible problems from behavior we haven't tested.” | Findings with evidence, impact, priority, fixes, and retest steps |
-| Usability test | “Plan a moderated test for booking and recovering from an unavailable slot.” | Recruitment criteria, neutral tasks, observable success, and iteration decisions |
+## Install and activate
 
-## Install
-
-From the project directory, with Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
+From your project directory, with Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
 
 ```sh
 npx skills add ruslanlap/ux-nng-playbook --skill ux-nng-playbook
 ```
 
-Select your agent, then ask it to use `ux-nng-playbook` and attach the artifact or describe your goal. For manual installation, copy the [skill folder](skills/ux-nng-playbook/) into your agent's skill directory. The skill itself has no runtime dependencies.
+Select your agent if prompted. Then ask it to use `ux-nng-playbook` and share the user’s goal or the artifact you want reviewed. For example:
 
-## Example
+> Use `ux-nng-playbook` to audit this screenshot for first-time mobile users. Separate what you can see from what still needs testing.
 
-[See all three modes on one clinic booking flow](examples/appointment-booking.md). A screenshot can show that a date marker is unlabeled; it cannot tell you whether retries create duplicate bookings. The playbook keeps those statements separate and gives you a check for each.
+For manual installation, copy the [skill folder](skills/ux-nng-playbook/) into your agent’s skill directory. The skill has no runtime dependencies.
 
-## Attribution
+## Choose a mode
 
-This is an independent, unofficial project. It is not affiliated with or endorsed by Nielsen Norman Group. Credits and links to Jakob Nielsen's heuristics and the NN/g methods are in [the skill](skills/ux-nng-playbook/SKILL.md#sources). No NN/g articles, templates, illustrations or branding assets are redistributed. The [MIT license](LICENSE) covers only this repository's original material.
+![Three independent UX modes: design a flow, audit an interface, or plan a usability test.](assets/workflow.svg)
+
+Start with who needs to do what and on which device. Pick the mode that fits the decision:
+
+- **Design** when you’re building or revising a flow. Get the steps, key states (including errors and recovery), accessibility requirements, and acceptance checks.
+- **Audit** when there’s already an interface to inspect. Get prioritized fixes and retest steps, with evidence labeled **Observed**, **Inferred**, or **Not checked**.
+- **Usability-test plan** when you need to see what people actually do. Get recruitment criteria, neutral tasks, observable success criteria, and a rule for what to change based on the results.
+
+## Example: mobile clinic booking
+
+The [worked example](examples/appointment-booking.md) uses all three modes. The screenshot description mentions unlabeled dots beside dates. It can’t tell you whether retrying after a timeout could create a duplicate booking. That risk needs a staging check, not a bug label. This is an example, not participant research.
+
+## Sources and scope
+
+The playbook draws on Jakob Nielsen’s usability heuristics and Nielsen Norman Group’s guidance on heuristic evaluation and usability testing. See the [original readings and author credits](skills/ux-nng-playbook/SKILL.md#sources).
+
+This is an unofficial, non-exhaustive playbook, not affiliated with or endorsed by Nielsen Norman Group. It doesn’t replace participant research or establish accessibility conformance. The [MIT license](LICENSE) covers only this repository’s original material, not the linked NN/g resources.
